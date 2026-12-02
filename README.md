@@ -8,7 +8,7 @@
 | code | conversations |
 | :--- | :--- |
 | **7** [indexed public commits ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic&type=commits) | **0** [pull requests opened ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Apr&type=pullrequests) |
-| **2** [public repos ↗](https://github.com/ccoquette?tab=repositories) | **0** [issues opened ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues) |
+| **1** [public repo ↗](https://github.com/ccoquette?tab=repositories) | **0** [issues opened ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues) |
 
 <sub>public snapshot · 2 dec 2026 · links show current counts</sub>
 
