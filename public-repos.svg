@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="58" viewBox="0 0 104 58">
+  <rect x=".75" y=".75" width="102.5" height="56.5" rx="11" fill="#fdf7f2" stroke="#976351" stroke-opacity=".63"/>
+  <path d="M2 3h5l2 2h7v10H2zm0 5h14" transform="translate(13 13)" fill="none" stroke="#976351" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="57" y="29" text-anchor="middle" fill="#552e27" font-family="system-ui, sans-serif" font-size="23" font-weight="650">1</text>
+  <text x="52" y="46" text-anchor="middle" fill="#552e27" font-family="system-ui, sans-serif" font-size="11.5" font-weight="500">public repo</text>
+</svg>
