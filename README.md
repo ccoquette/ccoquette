@@ -1,27 +1,18 @@
+<p align="center"><img src="./mini-bow.svg" width="192" height="44" alt=""></p>
+
+<h1 align="center">hi, i’m coquette ♡</h1>
+
+<p align="center">mostly <strong>c#</strong> around here. glad you found my little corner of github ♡</p>
+
 <p align="center">
-  <img src="./ribbon.svg" alt="Coquette: a little corner of GitHub, with a blush-pink ribbon banner" width="980">
+  <a href="https://github.com/ccoquette/ccoquette/commits/main/"><img src="./profile-commits.svg" width="93" alt="15 commits in my public profile repo"></a>
+  <a href="https://github.com/ccoquette?tab=repositories&amp;type=public"><img src="./public-repos.svg" width="93" alt="1 public repository"></a>
+  <a href="https://github.com/ccoquette#js-contribution-activity"><img src="./activity-log.svg" width="93" alt="See my live GitHub activity"></a>
 </p>
+<p align="center"><sub>counts as of 2 dec 2026 · tap a sticker for the live page</sub></p>
 
-<h2 align="center">hi, i’m coquette 🎀</h2>
-<p align="center">i code in <strong>C#</strong> often and i love <strong>Codex</strong> and <strong>Claude Code</strong> ❤️❤️❤️</p>
-<p align="center"><sub>♡ &nbsp; · &nbsp; ୨୧ &nbsp; · &nbsp; ♡</sub></p>
+### on my desk ୨୧
 
-### ♡ on my desk
+<kbd>C#</kbd> for the actual coding. <kbd>Codex</kbd> + <kbd>Claude Code</kbd> for a second pair of eyes.
 
-|  |  |
-| :--- | :--- |
-| `01` **C#** | what i reach for when an idea needs to become code |
-| `02` **Codex** | an extra pair of eyes when i’m working through a build |
-| `03` **Claude Code** | another favorite for talking through tricky bits |
-
-<details>
-  <summary><strong>🎀 &nbsp; a little hello in C#</strong></summary>
-  <br>
-
-```csharp
-Console.WriteLine("hi, i’m coquette! ♡");
-```
-
-</details>
-
-<p align="center"><sub>♡ &nbsp; thanks for stopping by &nbsp; ♡</sub></p>
+<sub><a href="https://github.com/ccoquette?tab=stars">my stars</a> · <a href="https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Apr&type=pullrequests">pull requests</a> · <a href="https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues">issues</a></sub>
