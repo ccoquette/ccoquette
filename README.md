@@ -5,13 +5,13 @@
 <p align="center">mostly <strong>c#</strong> around here. glad you found my little corner of github ♡</p>
 
 <p align="center">
-  <a href="https://github.com/ccoquette/ccoquette/commits/main/"><img src="./profile-commits.svg" width="93" alt="15 commits in my public profile repo"></a>
+  <a href="https://github.com/ccoquette/ccoquette/commits/main/"><img src="./profile-commits.svg" width="93" alt="18 commits in my public profile repo"></a>
   <a href="https://github.com/ccoquette?tab=repositories&amp;type=public"><img src="./public-repos.svg" width="93" alt="1 public repository"></a>
   <a href="https://github.com/ccoquette#js-contribution-activity"><img src="./activity-log.svg" width="93" alt="See my live GitHub activity"></a>
 </p>
 <p align="center"><sub>counts as of 2 dec 2026 · tap a sticker for the live page</sub></p>
 
-### on my desk ୨୧
+### on my desk
 
 <kbd>C#</kbd> for the actual coding. <kbd>Codex</kbd> + <kbd>Claude Code</kbd> for a second pair of eyes.
 
