@@ -1,27 +1,19 @@
-# hi, i’m coquette ୨୧
+<p align="center"><sub>✦ &nbsp; a little github notebook &nbsp; ✦</sub></p>
+<h1 align="center">hi, i’m coquette ୨୧</h1>
+<p align="center">i code in <strong>c#</strong> a lot and i love <strong>codex</strong> and <strong>claude code</strong> ❤️❤️❤️</p>
+<p align="center"><a href="https://github.com/ccoquette?tab=repositories">my repos</a> &nbsp;♡&nbsp; <a href="https://github.com/ccoquette#js-contribution-activity">my activity</a></p>
 
-i code in **c#** a lot, and i love **codex** and **claude code** ❤️❤️❤️
+### ♡ public github stats
 
-[my repos](https://github.com/ccoquette?tab=repositories) ♡ [what i’ve been up to](https://github.com/ccoquette#js-contribution-activity)
+| code | community |
+| :--- | :--- |
+| **[5](https://github.com/search?q=author%3Accoquette+is%3Apublic&type=commits)** indexed public commits | **[0](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Apr&type=pullrequests)** pull requests opened |
+| **[2](https://github.com/ccoquette?tab=repositories)** public repos | **[0](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues)** issues opened |
 
-### the little numbers corner
+<sub>snapshot · 2 dec 2026 · tap a number for live results</sub>
 
-| on public github | count |
-| :--- | ---: |
-| [commits github search found](https://github.com/search?q=author%3Accoquette+is%3Apublic&type=commits) | **5** |
-| [public repos on my profile](https://github.com/ccoquette?tab=repositories) | **2** |
-| [pull requests i’ve opened](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Apr&type=pullrequests) | **0** |
-| [issues i’ve opened](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues) | **0** |
+### ♡ on my desk
 
-<sub>♡ snapshot from 2 dec 2026, before this edit. commit search covers indexed public default branches. the links go to live results.</sub>
+**c#** is my go-to. **codex** and **claude code** are my favorites to have open when i’m working on something.
 
-### things i like coding with 🎀
-
-- **c#** is my go-to.
-- **codex** and **claude code** are my favorites to have open while i’m coding.
-
-### a few places to poke around
-
-[commit history](https://github.com/search?q=author%3Accoquette+is%3Apublic&type=commits) · [contribution calendar](https://github.com/ccoquette#js-contribution-activity) · [public projects](https://github.com/ccoquette?tab=projects)
-
-thanks for stopping by my little corner of github ♡
+<p align="center"><em>thanks for stopping by ♡</em></p>
