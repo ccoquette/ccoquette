@@ -1,19 +1,27 @@
-<p align="center">୨୧</p>
-<h1 align="center">hi, i’m coquette</h1>
-<p align="center">i code in <strong>c#</strong> a lot and i love <strong>codex</strong> and <strong>claude code</strong> ❤️❤️❤️</p>
-<p align="center"><a href="https://github.com/ccoquette?tab=repositories">my repos</a> &nbsp;·&nbsp; <a href="https://github.com/ccoquette#js-contribution-activity">my activity</a> &nbsp;·&nbsp; <a href="https://github.com/ccoquette?tab=stars">my stars</a></p>
+<p align="center">
+  <img src="./ribbon.svg" alt="Coquette: a little corner of GitHub, with a blush-pink ribbon banner" width="980">
+</p>
 
-### little numbers ♡
+<h2 align="center">hi, i’m coquette 🎀</h2>
+<p align="center">i code in <strong>C#</strong> often and i love <strong>Codex</strong> and <strong>Claude Code</strong> ❤️❤️❤️</p>
+<p align="center"><sub>♡ &nbsp; · &nbsp; ୨୧ &nbsp; · &nbsp; ♡</sub></p>
 
-| code | conversations |
+### ♡ on my desk
+
+|  |  |
 | :--- | :--- |
-| **7** [indexed public commits ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic&type=commits) | **0** [pull requests opened ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Apr&type=pullrequests) |
-| **1** [public repo ↗](https://github.com/ccoquette?tab=repositories) | **0** [issues opened ↗](https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues) |
+| `01` **C#** | what i reach for when an idea needs to become code |
+| `02` **Codex** | an extra pair of eyes when i’m working through a build |
+| `03` **Claude Code** | another favorite for talking through tricky bits |
 
-<sub>public snapshot · 2 dec 2026 · links show current counts</sub>
+<details>
+  <summary><strong>🎀 &nbsp; a little hello in C#</strong></summary>
+  <br>
 
-### on my desk
+```csharp
+Console.WriteLine("hi, i’m coquette! ♡");
+```
 
-**c#** for the actual coding. **codex** and **claude code** for when i want a second pair of eyes.
+</details>
 
-<p align="center"><em>thanks for stopping by ♡</em></p>
+<p align="center"><sub>♡ &nbsp; thanks for stopping by &nbsp; ♡</sub></p>
