@@ -5,9 +5,9 @@
 <p align="center">mostly <strong>c#</strong> around here. glad you found my little corner of github ♡</p>
 
 <p align="center">
-  <a href="https://github.com/ccoquette/ccoquette/commits/main/"><img src="./profile-commits.svg" width="93" alt="18 commits in my public profile repo"></a>
+  <a href="https://github.com/ccoquette/ccoquette/commits/main/"><img src="https://github.com/ccoquette/ccoquette/raw/d757bd62d0186bf582beb85f60ac7c9c522a11ac/profile-commits.svg" width="93" alt="20 commits in my public profile repo"></a>
   <a href="https://github.com/ccoquette?tab=repositories&amp;type=public"><img src="./public-repos.svg" width="93" alt="1 public repository"></a>
-  <a href="https://github.com/ccoquette#js-contribution-activity"><img src="./activity-log.svg" width="93" alt="See my live GitHub activity"></a>
+  <a href="https://github.com/ccoquette#js-contribution-activity"><img src="https://github.com/ccoquette/ccoquette/raw/d757bd62d0186bf582beb85f60ac7c9c522a11ac/activity-log.svg" width="93" alt="See my live GitHub activity"></a>
 </p>
 <p align="center"><sub>counts as of 2 dec 2026 · tap a sticker for the live page</sub></p>
 
