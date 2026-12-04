@@ -11,4 +11,8 @@
 </p>
 <p align="center"><sub>sticker counts from 2 dec 2026<br>tap a sticker for the live page</sub></p>
 
+<p align="center">gulp</p>
+
+<p align="center"><img src="./profile-stats.png" width="640" alt="stats screenshot with the handle blurred"></p>
+
 <sub><a href="https://github.com/ccoquette?tab=stars">my stars</a> &nbsp; <a href="https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Apr&type=pullrequests">pull requests</a> &nbsp; <a href="https://github.com/search?q=author%3Accoquette+is%3Apublic+is%3Aissue&type=issues">issues</a></sub>
